@@ -1,0 +1,18 @@
+{
+  "name": "realtime-inventory-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-tenant real-time inventory platform with atomic stock control and safe Gemini AI assistant",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test",
+    "build": "npm --prefix client run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
